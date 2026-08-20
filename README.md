@@ -18,6 +18,8 @@ I build production commerce platforms: multi-tenant storefronts, B2B dashboards,
 
 ## Building
 
+**Curb** — an agentic frontend reviewer that drives React components through their interaction states, root-causes accessibility and performance defects to source, and ships **verified** patches. Every fix is gated by a deterministic in-browser oracle (`axe-core`, accessibility tree, focus tracing, AST analysis), so no unverified change is ever surfaced. Tools are declared server-side and executed client-side, which puts the verify-repair loop in the visitor's browser at zero marginal cost. It also reports coupled accessibility↔performance regressions that page-level auditors cannot detect. *In development.*
+
 **[FitPilot](https://github.com/iamshahid1997/fitpilot)** — fully local, zero-cost AI job-fit analyzer, resume tailor and multi-portal job scraper. Next.js + TypeScript, running entirely on a local Ollama model. No API keys, no hosted services.
 
 ## Stack
